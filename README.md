@@ -2,7 +2,7 @@
 
 A small end-to-end face recognition project: faces are detected with a Haar cascade, embedded with a pretrained FaceNet model, classified with an SVM, and served through a Streamlit web app.
 
-**Live demo:** `<add the Streamlit app URL after deployment>`
+**Live demo:** https://facial-recognition-with-facenet-srtym4hbdtm4cgwwjtcunj.streamlit.app/
 
 ## Pipeline
 
