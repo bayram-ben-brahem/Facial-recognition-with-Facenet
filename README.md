@@ -104,4 +104,4 @@ Face embeddings are biometric data. This project is for learning and demonstrati
 
 ## License
 
-`<choose a license and add a LICENSE file>`
+This project is released under the MIT License. See [LICENSE](LICENSE).
