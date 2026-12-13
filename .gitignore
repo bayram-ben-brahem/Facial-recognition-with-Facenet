@@ -1,0 +1,13 @@
+# data and generated arrays (large, not needed by the app)
+data/
+*.npz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# environment / OS
+.venv/
+.env
+.DS_Store
